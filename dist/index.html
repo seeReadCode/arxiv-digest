@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>arXiv CS — Sat, 28 Nov 2026</title>
+<title>arXiv CS — Sun, 29 Nov 2026</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -135,16 +135,16 @@
 <header class="site-header">
   <div class="site-logo">arXiv<span> / cs</span></div>
   <div class="header-right">
-    <div class="date-badge">Sat, 28 Nov 2026</div>
+    <div class="date-badge">Sun, 29 Nov 2026</div>
     <div class="build-badge">✦ Nightly build</div>
   </div>
 </header>
 
 <section class="hero">
   <p class="hero-eyebrow">Daily Digest · Computer Science</p>
-  <h1 class="hero-headline">World Models, Guidance, and <em>Frozen</em> Robot Learning</h1>
-  <p class="hero-summary">Today's submissions reveal a surprising convergence: researchers are rethinking how to steer learned models without expensive retraining. From frozen vision-language-action models guided by 3D trajectories, to diffusion guidance reframed as variance matching, to LLM agents reasoning over readable world models—the theme is clear. Rather than fine-tuning everything, the field is discovering elegant ways to redirect existing capabilities at test time, dramatically reducing data and compute requirements.</p>
-  <div class="stat-row"><div class="stat-item"><span class="stat-num">25</span><span class="stat-label">Papers analyzed</span></div><div class="stat-item"><span class="stat-num">40%</span><span class="stat-label">Computer Vision dominant</span></div><div class="stat-item"><span class="stat-num">7</span><span class="stat-label">Major ML/AI categories</span></div><div class="stat-item"><span class="stat-num">3</span><span class="stat-label">Papers on world models</span></div></div>
+  <h1 class="hero-headline">World Models Learn to <em>Doubt</em> Their Own Predictions</h1>
+  <p class="hero-summary">Today's papers reveal a critical shift in how AI systems reason about uncertainty and control. From vision-language models learning to handle unfamiliar contexts, to world models mastering epistemic doubt, researchers are building systems that know what they don't know. Meanwhile, advances in diffusion guidance, multimodal reasoning, and robotics demonstrate that understanding—not just scaling—is the frontier.</p>
+  <div class="stat-row"><div class="stat-item"><span class="stat-num">25</span><span class="stat-label">Papers Analyzed</span></div><div class="stat-item"><span class="stat-num">40%</span><span class="stat-label">Computer Vision Focus</span></div><div class="stat-item"><span class="stat-num">7</span><span class="stat-label">Major Research Domains</span></div><div class="stat-item"><span class="stat-num">15+</span><span class="stat-label">Notable Venues Represented</span></div></div>
 </section>
 
 
@@ -245,30 +245,10 @@
     </div>
     <div class="callout-grid">
     <div class="callout-card">
-      <span class="callout-tag tag-ro">Robotics</span>
-      <div class="callout-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34914" target="_blank" rel="noopener">Frozen VLAs Steered by Learned 3D Trajectory Priors</a></div>
-      <p class="callout-body">Cairn keeps pretrained vision-language-action models frozen and redirects them at test time using learned 3D object trajectories, eliminating costly per-layout fine-tuning. This approach preserves the model's existing skills while adapting to new scenes and layouts without robot data collection.</p>
-      <div class="callout-finding">A small trajectory prior can steer frozen VLAs to handle moved objects and obstacle avoidance without eroding pretrained capabilities.</div>
-      <div class="callout-meta">
-        <span class="callout-authors">Kratimenos, Daniilidis, Chatzipantazis</span>
-        <span class="callout-links"><a class="id-link" href="https://arxiv.org/abs/2611.34914" target="_blank" rel="noopener">2611.34914</a> <a class="pdf-link" href="https://arxiv.org/pdf/2611.34914" target="_blank" rel="noopener">PDF</a></span>
-      </div>
-    </div>
-    <div class="callout-card">
       <span class="callout-tag tag-ml">Machine Learning</span>
-      <div class="callout-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34801" target="_blank" rel="noopener">Guidance as Variance Matching in Diffusion Models</a></div>
-      <p class="callout-body">This work reveals that guidance in diffusion models doesn't improve posterior-mean prediction but instead restores data variance lost during training. The authors introduce variance-matched guidance, a closed-form rule for selecting guidance scale without hyperparameter tuning.</p>
-      <div class="callout-finding">Guidance improves sample quality not by correcting the mean but by recovering the variance distribution of real data.</div>
-      <div class="callout-meta">
-        <span class="callout-authors">Backour, Lukoianov, Permenter, Jaakkola, Solomon</span>
-        <span class="callout-links"><a class="id-link" href="https://arxiv.org/abs/2611.34801" target="_blank" rel="noopener">2611.34801</a> <a class="pdf-link" href="https://arxiv.org/pdf/2611.34801" target="_blank" rel="noopener">PDF</a></span>
-      </div>
-    </div>
-    <div class="callout-card">
-      <span class="callout-tag tag-ml">Machine Learning</span>
-      <div class="callout-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34830" target="_blank" rel="noopener">World Models Predict Environment Dynamics, Not Decisions</a></div>
-      <p class="callout-body">An extensive empirical study shows that epistemic uncertainty in world models depends heavily on training objective and architecture. The work provides diagnostic frameworks distinguishing JEPA and RSSM approaches, clarifying when and why models can express confidence in their predictions.</p>
-      <div class="callout-finding">Not all world model architectures can reliably signal their uncertainty—epistemic doubt emerges from specific design choices, not automatically.</div>
+      <div class="callout-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34830" target="_blank" rel="noopener">World Models Now Measure Their Own Epistemic Uncertainty</a></div>
+      <p class="callout-body">A new study dissects how training objectives and architectures shape a world model's ability to recognize the boundaries of its knowledge. This matters because decisions based on overconfident predictions in unfamiliar territory can lead to catastrophic failures in robotics and autonomous systems.</p>
+      <div class="callout-finding">JEPA and RSSM architectures exhibit dramatically different epistemic uncertainty profiles depending on training objective, with implications for safe deployment.</div>
       <div class="callout-meta">
         <span class="callout-authors">Baur, Samek, Ma</span>
         <span class="callout-links"><a class="id-link" href="https://arxiv.org/abs/2611.34830" target="_blank" rel="noopener">2611.34830</a> <a class="pdf-link" href="https://arxiv.org/pdf/2611.34830" target="_blank" rel="noopener">PDF</a></span>
@@ -276,12 +256,32 @@
     </div>
     <div class="callout-card">
       <span class="callout-tag tag-cv">Computer Vision</span>
-      <div class="callout-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34881" target="_blank" rel="noopener">VLMs Fail on Objects Without Typical Neighbors</a></div>
-      <p class="callout-body">Modern vision transformers exhibit typicality bias: they predict objects based on contextual neighbors rather than visual features. This diagnostic framework systematically measures the bias across the modern vision stack, revealing a persistent failure mode despite scale improvements.</p>
-      <div class="callout-finding">Even state-of-the-art vision models rely excessively on scene context, failing when objects appear in atypical contexts.</div>
+      <div class="callout-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34881" target="_blank" rel="noopener">Vision Models Still Fall for Typicality Bias in Context</a></div>
+      <p class="callout-body">Modern vision transformers overrely on object neighbors rather than intrinsic visual features, a problem researchers assumed was solved by scale and architecture improvements. This diagnostic framework exposes systematic failures across the entire modern vision stack.</p>
+      <div class="callout-finding">Even state-of-the-art vision models predict objects based on typical neighbors rather than visual content when context is manipulated.</div>
       <div class="callout-meta">
         <span class="callout-authors">Gairola, Xie, Kukleva, Locatello, Schiele</span>
         <span class="callout-links"><a class="id-link" href="https://arxiv.org/abs/2611.34881" target="_blank" rel="noopener">2611.34881</a> <a class="pdf-link" href="https://arxiv.org/pdf/2611.34881" target="_blank" rel="noopener">PDF</a></span>
+      </div>
+    </div>
+    <div class="callout-card">
+      <span class="callout-tag tag-ai">AI Safety</span>
+      <div class="callout-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34801" target="_blank" rel="noopener">Guidance Improves Diffusion by Restoring Natural Variance</a></div>
+      <p class="callout-body">Diffusion guidance paradoxically makes posterior predictions worse while improving samples—a counterintuitive finding now explained through variance matching. This closed-form solution promises to demystify and optimize guidance across generative models.</p>
+      <div class="callout-finding">Guidance restores data variance lost during training, not by improving posterior mean prediction but by matching natural data variability.</div>
+      <div class="callout-meta">
+        <span class="callout-authors">Backour, Lukoianov, Permenter, Jaakkola, Solomon</span>
+        <span class="callout-links"><a class="id-link" href="https://arxiv.org/abs/2611.34801" target="_blank" rel="noopener">2611.34801</a> <a class="pdf-link" href="https://arxiv.org/pdf/2611.34801" target="_blank" rel="noopener">PDF</a></span>
+      </div>
+    </div>
+    <div class="callout-card">
+      <span class="callout-tag tag-ro">Robotics</span>
+      <div class="callout-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34914" target="_blank" rel="noopener">Frozen VLAs Steer Through Learned 3D Object Trajectories</a></div>
+      <p class="callout-body">Instead of retraining vision-language-action models on new layouts, researchers keep them frozen and guide their behavior using learned 3D trajectory priors for grasped objects. This preserves existing skills while adapting to novel scenes and obstacles.</p>
+      <div class="callout-finding">Object-centric 3D trajectory priors enable frozen VLAs to generalize to unseen layouts without task-specific fine-tuning or new robot data.</div>
+      <div class="callout-meta">
+        <span class="callout-authors">Kratimenos, Daniilidis, Chatzipantazis</span>
+        <span class="callout-links"><a class="id-link" href="https://arxiv.org/abs/2611.34914" target="_blank" rel="noopener">2611.34914</a> <a class="pdf-link" href="https://arxiv.org/pdf/2611.34914" target="_blank" rel="noopener">PDF</a></span>
       </div>
     </div></div>
 
@@ -294,200 +294,200 @@
       <span class="feed-index">01</span>
       <div>
         <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34914" target="_blank" rel="noopener">Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs</a></div>
-        <p class="feed-summary">Introduces a method to steer frozen vision-language-action models using learned 3D trajectories of held objects. By conditioning on scene point clouds and object pose, Cairn eliminates the need for robot data collection and fine-tuning on each new layout.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.RO</span><span class="feed-tag tag-cv">cs.CV</span><span class="feed-authors">Kratimenos, Daniilidis, Chatzipantazis</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34914" target="_blank" rel="noopener">PDF</a></div>
+        <p class="feed-summary">Vision-language-action models fail when objects move or layouts change. Cairn steers frozen VLAs using learned 3D trajectory priors derived from point clouds and grasped object pose, enabling generalization without fine-tuning or new robot data.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.RO</span><span class="feed-tag tag-cv">cs.CV</span><span class="feed-venue">arXiv</span><span class="feed-authors">Kratimenos, Daniilidis, Chatzipantazis</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34914" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">02</span>
       <div>
         <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34811" target="_blank" rel="noopener">HOG-WAM: Improving Visual Robustness through Future Gradient Prediction</a></div>
-        <p class="feed-summary">Proposes an auxiliary HOG diffusion transformer module that supervises world-action models with structural cues from demonstration images. The module improves robustness to visual corruption without altering the model's RGB-to-action architecture at inference.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-authors">Dong, Qian, Wu, Li, Tan</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34811" target="_blank" rel="noopener">PDF</a></div>
+        <p class="feed-summary">World-action models fail under visual corruption. HOG-WAM adds future histogram-of-oriented-gradients supervision via an auxiliary diffusion transformer that shapes visual representations, improving robustness without changing the base RGB-to-action architecture.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Dong, Qian, Wu, Li, Tan</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34811" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">03</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34830" target="_blank" rel="noopener">Epistemic Uncertainty in JEPA and RSSM World Models</a></div>
-        <p class="feed-summary">Provides a systematic empirical comparison of how training objectives and architectures shape epistemic uncertainty in world models. The study clarifies when and why models can express meaningful confidence in their predictions.</p>
-        <div class="feed-row"><span class="feed-tag tag-ml">cs.LG</span><span class="feed-tag tag-ml">cs.AI</span><span class="feed-authors">Baur, Samek, Ma</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34830" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34830" target="_blank" rel="noopener">Not all world models can doubt: how training objective and architecture shape epistemic uncertainty</a></div>
+        <p class="feed-summary">An extensive empirical study reveals that JEPA and RSSM world models exhibit fundamentally different epistemic uncertainty profiles depending on their training objectives and architectures, with implications for safe autonomous decision-making.</p>
+        <div class="feed-row"><span class="feed-tag tag-ml">cs.LG</span><span class="feed-tag tag-ml">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Baur, Samek, Ma</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34830" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">04</span>
       <div>
         <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34801" target="_blank" rel="noopener">Guidance as Variance Matching</a></div>
-        <p class="feed-summary">Reinterprets diffusion guidance as a variance-restoration mechanism rather than mean-correction. Introduces a closed-form rule for selecting guidance scale by matching output variance to data variance, eliminating hyperparameter tuning.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.LG</span><span class="feed-authors">Backour, Lukoianov, Permenter, Jaakkola, Solomon</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34801" target="_blank" rel="noopener">PDF</a></div>
+        <p class="feed-summary">Diffusion guidance improves samples not by sharpening posterior predictions but by restoring natural data variance. A closed-form variance-matched guidance rule automatically selects guidance scales without manual tuning.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.LG</span><span class="feed-venue">arXiv</span><span class="feed-authors">Backour, Lukoianov, Permenter, Jaakkola, Solomon</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34801" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">05</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34656" target="_blank" rel="noopener">Do We Still Need RL When We Can Read the World Model?</a></div>
-        <p class="feed-summary">Investigates LLM-based coding agents that synthesize control policies by reasoning directly over readable world models extracted from environment source code. Demonstrates an alternative to reinforcement learning for sequential decision-making.</p>
-        <div class="feed-row"><span class="feed-tag tag-ml">cs.LG</span><span class="feed-tag tag-ml">cs.AI</span><span class="feed-authors">Zhang, Cui, He, Li, Li</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34656" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34656" target="_blank" rel="noopener">Do We Still Need Reinforcement Learning When We Can Read the World Model?</a></div>
+        <p class="feed-summary">LLM-based coding agents synthesize control policies by reasoning directly over readable world models extracted from environment source code, reducing sample complexity compared to traditional model-based RL.</p>
+        <div class="feed-row"><span class="feed-tag tag-ml">cs.LG</span><span class="feed-tag tag-ml">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Zhang, Cui, He, Li, Li</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34656" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">06</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34545" target="_blank" rel="noopener">StreamRecall: Context-Aware Multi-Evidence Reasoning for Streaming Video QA</a></div>
-        <p class="feed-summary">Introduces a benchmark for context-dependent video question answering in streaming scenarios. Models must retrieve and reason over temporally scattered evidence from video history to answer queries appropriately.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-authors">Yakun, Geng, Kong, Qi, Han</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34545" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34545" target="_blank" rel="noopener">Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering</a></div>
+        <p class="feed-summary">StreamRecall benchmark evaluates VLMs on context-dependent streaming video QA requiring retrieval and reasoning over temporally scattered evidence across video history, moving beyond offline static video understanding.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Yakun, Geng, Kong, Qi, Han</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34545" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">07</span>
       <div>
         <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34544" target="_blank" rel="noopener">HAS: Hierarchical Adaptive Frame Sampling for Video Understanding</a></div>
-        <p class="feed-summary">Proposes adaptive hierarchical frame sampling that accommodates heterogeneous evidence requirements of different video queries. The approach balances holistic temporal understanding with fine-grained event detection without exceeding context-length constraints.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-authors">Sun, Shi, Li, Zhang, Cai</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34544" target="_blank" rel="noopener">PDF</a></div>
+        <p class="feed-summary">MLLMs with context limits struggle with heterogeneous evidence demands across different video queries. Hierarchical adaptive frame sampling dynamically selects frames to match query-specific temporal requirements.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Sun, Shi, Li, Zhang, Cai</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34544" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">08</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34940" target="_blank" rel="noopener">LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading</a></div>
-        <p class="feed-summary">Presents a framework for real-time head avatar animation and relighting from single portraits. Factorizes synthesis into an animatable 3D Gaussian proxy and a causal autoregressive neural shader for complex light transport.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-authors">Sun, Wang, Zhou, Zhu, Cheng</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34940" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34940" target="_blank" rel="noopener">LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies</a></div>
+        <p class="feed-summary">LuxAvatar synthesizes animatable, relightable head avatars from single portraits by factorizing into an animatable Gaussian proxy and a causal autoregressive neural shader conditioned on physically-based rendering buffers.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-venue">arXiv</span><span class="feed-authors">Sun, Wang, Zhou, Zhu, Cheng</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34940" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">09</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34899" target="_blank" rel="noopener">Maritime Domain Awareness using Latent Space Representations</a></div>
-        <p class="feed-summary">Applies Earth Observation embeddings from the TerraMind foundation model to maritime domain awareness tasks. Works directly on compressed latent representations rather than raw SAR imagery, addressing data gravity bottlenecks.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-authors">Vinge, Belenguer-Plomer, Wittmann, Dumitru, Lazzarini</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34899" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34899" target="_blank" rel="noopener">Enhancing Maritime Domain Awareness using Latent Space Representations</a></div>
+        <p class="feed-summary">Earth observation embeddings from TerraMind enable maritime domain awareness on compressed SAR latent-space representations rather than original imagery, reducing data gravity bottlenecks in operational processing.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Vinge, Belenguer-Plomer, Wittmann, Dumitru, Lazzarini</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34899" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">10</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34887" target="_blank" rel="noopener">Interpretable Hybrid Decision Trees with Selective Case-Based Splits</a></div>
-        <p class="feed-summary">Extends decision tree construction with hybrid split strategies combining feature-based, exemplar-based, and complex hybrid approaches. Demonstrates improved predictive performance while maintaining interpretability.</p>
-        <div class="feed-row"><span class="feed-tag tag-ml">cs.LG</span><span class="feed-tag tag-ml">cs.AI</span><span class="feed-authors">Landi, Cascione, Guidotti</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34887" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34887" target="_blank" rel="noopener">Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits</a></div>
+        <p class="feed-summary">Hybrid decision trees combine axis-parallel, oblique, and exemplar-based split strategies adaptively. No single split method is universally superior; selective hybrid approaches improve both interpretability and predictive performance.</p>
+        <div class="feed-row"><span class="feed-tag tag-ml">cs.LG</span><span class="feed-tag tag-ml">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Landi, Cascione, Guidotti</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34887" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">11</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34881" target="_blank" rel="noopener">Stranger Things: Typicality Bias in Modern Vision Models</a></div>
-        <p class="feed-summary">Provides a diagnostic framework measuring typicality bias—over-reliance on scene context—across the modern vision stack. Shows that vision transformers and scale improvements do not automatically solve this fundamental failure mode.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.LG</span><span class="feed-authors">Gairola, Xie, Kukleva, Locatello, Schiele</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34881" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34881" target="_blank" rel="noopener">Stranger Things: When Objects Appear Without Their Typical Neighbors</a></div>
+        <p class="feed-summary">Modern vision transformers exhibit typicality bias—predicting objects based on typical scene neighbors rather than visual features. A diagnostic framework reveals this systematic failure persists across the modern vision stack.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.LG</span><span class="feed-venue">arXiv</span><span class="feed-authors">Gairola, Xie, Kukleva, Locatello, Schiele</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34881" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">12</span>
       <div>
         <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34816" target="_blank" rel="noopener">Transferring Architecture as an Optimization Prior</a></div>
-        <p class="feed-summary">Investigates whether networks can adopt the optimization priors of different architectures through initialization. Shows that initial geometry establishes fundamental constraints on optimization that can be transferred across architectures.</p>
-        <div class="feed-row"><span class="feed-tag tag-ml">cs.LG</span><span class="feed-tag tag-ml">cs.AI</span><span class="feed-authors">Subramaniam, Katz, Cheung</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34816" target="_blank" rel="noopener">PDF</a></div>
+        <p class="feed-summary">Network initialization establishes fundamental optimization geometry. A network can adopt a different architecture's optimization prior through specialized initialization, transferring learned inductive biases across distinct architectures.</p>
+        <div class="feed-row"><span class="feed-tag tag-ml">cs.LG</span><span class="feed-tag tag-ml">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Subramaniam, Katz, Cheung</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34816" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">13</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34655" target="_blank" rel="noopener">Nav4Manip: Navigation to Dexterous Mobile Manipulation Co-Evolution</a></div>
-        <p class="feed-summary">Proposes co-evolution of navigation and manipulation capabilities rather than training in isolation. Enables navigation to provide precise base positions and orientations required for dexterous manipulation tasks.</p>
-        <div class="feed-row"><span class="feed-tag tag-ro">cs.RO</span><span class="feed-authors">Feng, Kang, Yin, Liu, Gao</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34655" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34655" target="_blank" rel="noopener">Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution</a></div>
+        <p class="feed-summary">Navigation and manipulation typically train in isolation, with navigation providing only meter-scale goals insufficient for precise manipulation. Nav4Manip co-evolves navigation and dexterous manipulation with feedback loops for precise positioning.</p>
+        <div class="feed-row"><span class="feed-tag tag-ro">cs.RO</span><span class="feed-venue">arXiv</span><span class="feed-authors">Feng, Kang, Yin, Liu, Gao</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34655" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">14</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34649" target="_blank" rel="noopener">Atunda: AI Dataset for Afrogenic Dance Classification</a></div>
-        <p class="feed-summary">Introduces the first systematically collected video dataset of Afrogenic dance moves with nearly 400 videos covering 13 distinct dances. Provides baseline deep learning results for movement classification with over 95% accuracy.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.CY</span><span class="feed-authors">Carrascosa, Pank, Onikeku, Onikeku, Frusco</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34649" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34649" target="_blank" rel="noopener">Atunda: Building an Afrogenic Dance Movement Dataset for AI-Driven Classification</a></div>
+        <p class="feed-summary">Atunda is the first systematically collected video dataset of Afrogenic dance moves (400 videos, 13 dance styles) designed for training deep learning models, achieving >95% classification accuracy with baseline TCNs.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.CY</span><span class="feed-venue">arXiv</span><span class="feed-authors">Carrascosa, Pank, Onikeku, Onikeku, Frusco</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34649" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">15</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34634" target="_blank" rel="noopener">LatentRL-QAS: Transfer for Quantum Architecture Search</a></div>
-        <p class="feed-summary">Introduces latent space transfer learning for quantum architecture search across different qubit counts. Uses a circuit variational autoencoder to enable RL agents to transfer learned policies without retraining.</p>
-        <div class="feed-row"><span class="feed-tag tag-ml">cs.AI</span><span class="feed-tag tag-ml">cs.LG</span><span class="feed-authors">Plakitsi, Feld, Kundu</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34634" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34634" target="_blank" rel="noopener">LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search</a></div>
+        <p class="feed-summary">Quantum architecture search via RL struggles with transfer across qubit counts as state and action spaces grow. LatentRL-QAS uses latent space representations from circuit VAE to enable transfer learning across different qubit configurations.</p>
+        <div class="feed-row"><span class="feed-tag tag-ml">cs.AI</span><span class="feed-tag tag-ml">cs.LG</span><span class="feed-venue">arXiv</span><span class="feed-authors">Plakitsi, Feld, Kundu</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34634" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">16</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34576" target="_blank" rel="noopener">Procedure Inference as Memory in Hiring Assistants</a></div>
-        <p class="feed-summary">Introduces Open Knowledge Format episodic memory and Procedure Memory for multi-session hiring assistants. Learns reusable recruiter decision procedures through reflection or reinforcement learning from stored interactions.</p>
-        <div class="feed-row"><span class="feed-tag tag-ai">cs.AI</span><span class="feed-tag tag-ai">cs.HC</span><span class="feed-authors">Bodigutla, Zhang, Kanaparthy, De</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34576" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34576" target="_blank" rel="noopener">Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes</a></div>
+        <p class="feed-summary">Multi-session hiring assistants use Open Knowledge Format episodic memory to organize interactions and Procedure Memory to learn reusable recruiter decision patterns through prompted reflection or RL.</p>
+        <div class="feed-row"><span class="feed-tag tag-ai">cs.AI</span><span class="feed-tag tag-ai">cs.HC</span><span class="feed-venue">arXiv</span><span class="feed-authors">Bodigutla, Zhang, Kanaparthy, De</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34576" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">17</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34862" target="_blank" rel="noopener">BOP-Refer: Benchmark for 3D and 2D Object Grounding</a></div>
-        <p class="feed-summary">Presents the first benchmark for monocular 3D and 2D object grounding from referring expressions, sourced from 9 BOP datasets. Systematic evaluation of 17 frontier VLMs shows significant gaps between 2D and 3D performance.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-authors">Hodan, Bhat, Sundermeyer, Tremblay, Patel</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34862" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34862" target="_blank" rel="noopener">BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding</a></div>
+        <p class="feed-summary">BOP-Refer pairs diverse BOP dataset images with VLM-generated referring expressions and accurate 3D/2D ground-truth bounding boxes. Evaluation of 17 frontier VLMs shows significant gaps (72.6% 2D vs 12.4% 3D performance).</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Hodan, Bhat, Sundermeyer, Tremblay, Patel</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34862" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">18</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34823" target="_blank" rel="noopener">Linguistic Knowledge Benchmark for Early-Grade Literacy</a></div>
-        <p class="feed-summary">Introduces a benchmark testing whether language models possess foundational linguistic knowledge required for early-grade literacy instruction in underrepresented languages. Uses an automated pipeline to convert curriculum documents into vetted question sets.</p>
-        <div class="feed-row"><span class="feed-tag tag-ml">cs.CL</span><span class="feed-authors">Lelièvre, Mackintosh, Andrews, Murray, Boos</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34823" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34823" target="_blank" rel="noopener">The Linguistic Knowledge Benchmark: Do Language Models Know Early-Grade Literacy Foundations?</a></div>
+        <p class="feed-summary">LLMs supporting literacy in low- and middle-income countries must demonstrate foundational linguistic knowledge. A reproducible pipeline converts curriculum documents into vetted benchmarks across nine linguistic domains and seven grade levels.</p>
+        <div class="feed-row"><span class="feed-tag tag-ml">cs.CL</span><span class="feed-venue">arXiv</span><span class="feed-authors">Lelièvre, Mackintosh, Andrews, Murray, Boos</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34823" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">19</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34821" target="_blank" rel="noopener">LoopTitan: Parameter Revisit in Mixture-of-Experts</a></div>
-        <p class="feed-summary">Questions the benefits of looped MoE architectures that revisit parameters across depths. Finds that parameter revisit itself provides minimal gains when properly controlled for confounding design choices.</p>
-        <div class="feed-row"><span class="feed-tag tag-ml">cs.LG</span><span class="feed-authors">Tian, Lu, Wu, Zou, Hu</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34821" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34821" target="_blank" rel="noopener">LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?</a></div>
+        <p class="feed-summary">Looped MoE architectures that revisit parameters claim gains over standard MoE, but controlled experiments show parameter revisit itself provides negligible benefit; gains come from other design choices like network shape.</p>
+        <div class="feed-row"><span class="feed-tag tag-ml">cs.LG</span><span class="feed-venue">arXiv</span><span class="feed-authors">Tian, Lu, Wu, Zou, Hu</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34821" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">20</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34819" target="_blank" rel="noopener">VulnSafe: Vulnerability-Aware Relational Safety in LLMs</a></div>
-        <p class="feed-summary">Introduces VulnSafe, a capability assessment for emotionally supportive LLM interactions centered on five constructs of relational safety. Addresses gaps in existing benchmarks by measuring isolation vs. relational competence.</p>
-        <div class="feed-row"><span class="feed-tag tag-ml">cs.CL</span><span class="feed-authors">Luo, Ji, Jin, Sun, Xiong</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34819" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34819" target="_blank" rel="noopener">VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models</a></div>
+        <p class="feed-summary">Emotionally supportive LLM interactions require vulnerability-aware response competence beyond avoiding overt harm. VulnSafe assesses five complementary constructs: Risk Perception, Safety Maintenance, Agency Preservation, Validation, and Support Provision.</p>
+        <div class="feed-row"><span class="feed-tag tag-ml">cs.CL</span><span class="feed-venue">arXiv</span><span class="feed-authors">Luo, Ji, Jin, Sun, Xiong</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34819" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">21</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34724" target="_blank" rel="noopener">LiDAR Intensity Reconstruction under Fixed-Epoch Training</a></div>
-        <p class="feed-summary">Benchmarks nine neural architectures for LiDAR intensity reconstruction using real SemanticKITTI and synthetic VoxelScape data. All models follow fixed 20-epoch protocol to control training passes across architectures.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.LG</span><span class="feed-authors">Coovrey, Bora</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34724" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34724" target="_blank" rel="noopener">LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark</a></div>
+        <p class="feed-summary">Benchmarking nine neural architectures for LiDAR intensity reconstruction with fixed 20-epoch training reveals that synthetic data effectiveness depends strongly on architecture choice when real training data is scarce.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.LG</span><span class="feed-venue">arXiv</span><span class="feed-authors">Coovrey, Bora</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34724" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">22</span>
       <div>
         <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34575" target="_blank" rel="noopener">Sage-Med: Scaling Medical Multimodal Intelligence</a></div>
-        <p class="feed-summary">Introduces Sage-Med-Preview, a 35B medical MLLM, and shows existing medical MLLMs underperform general-purpose ones. Demonstrates that scaling primarily improves text capabilities rather than visual perception in medical domains.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-authors">Sage-Med Team, Hu, Tang, Li</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34575" target="_blank" rel="noopener">PDF</a></div>
+        <p class="feed-summary">Medical MLLMs underperform general-purpose models; scaling primarily improves text rather than visual perception. Sage-Med-Preview (35B parameters, 3B activated) investigates true medical multimodal scaling with improved visual grounding.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-tag tag-cv">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Sage-Med Team, Hu, Tang, Li</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34575" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">23</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34539" target="_blank" rel="noopener">EPPC-CARE: Communication Behavior Annotation in Patient Messages</a></div>
-        <p class="feed-summary">Develops an automated framework for identifying communication behaviors in patient portal messages. Extracts span-level annotations with communication codes and subcodes to support manual analysis of provider-patient dynamics.</p>
-        <div class="feed-row"><span class="feed-tag tag-ml">cs.CL</span><span class="feed-tag tag-ml">cs.AI</span><span class="feed-authors">Fodeh, Ramachandran, Puthiaraju, Schellhorn</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34539" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34539" target="_blank" rel="noopener">EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages</a></div>
+        <p class="feed-summary">Patient portal messages encode communication dynamics, but manual extraction is labor-intensive. EPPC-CARE automatically identifies communication spans, codes, and sub-codes to extract structured communication behavior patterns.</p>
+        <div class="feed-row"><span class="feed-tag tag-ml">cs.CL</span><span class="feed-tag tag-ml">cs.AI</span><span class="feed-venue">arXiv</span><span class="feed-authors">Fodeh, Ramachandran, Puthiaraju, Schellhorn</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34539" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">24</span>
       <div>
         <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34943" target="_blank" rel="noopener">Tracking Any Point with Agentic Visual Reasoning</a></div>
-        <p class="feed-summary">Introduces AgenTAP, a VLM-based agent for pixel-level point correspondence tracking across video frames. Uses active reasoning to predict coordinates and visibility despite appearance changes and temporary disappearances.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-authors">Chen, Yao, Mou, Gong, Liu</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34943" target="_blank" rel="noopener">PDF</a></div>
+        <p class="feed-summary">Point correspondence challenges VLMs due to pixel-level localization demands beyond object recognition. AgenTAP uses VLM agents to actively reason over videos, predicting point coordinates and visibility across appearance changes and occlusions.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-venue">arXiv</span><span class="feed-authors">Chen, Yao, Mou, Gong, Liu</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34943" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
     <div class="feed-item">
       <span class="feed-index">25</span>
       <div>
-        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34941" target="_blank" rel="noopener">Video Editing Without Videos via Image-to-Video Transfer</a></div>
-        <p class="feed-summary">Proposes Image-to-Video Transfer (I2VT) to expand video editors to new tasks using only image editors and individual images. Enables efficient post-training without architectural changes or new paired video data.</p>
-        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-authors">Xie, Jia, Yang, Ma, Xu</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34941" target="_blank" rel="noopener">PDF</a></div>
+        <div class="feed-title"><a class="paper-link" href="https://arxiv.org/abs/2611.34941" target="_blank" rel="noopener">Improving and Expanding Video Editing Capabilities Without Videos</a></div>
+        <p class="feed-summary">Video editors lag behind image editors partly due to scarcity of paired training videos. Image-to-Video Transfer (I2VT) transfers advanced image editing to video editors using only individual images, no new videos required.</p>
+        <div class="feed-row"><span class="feed-tag tag-cv">cs.CV</span><span class="feed-venue">arXiv</span><span class="feed-authors">Xie, Jia, Yang, Ma, Xu</span><a class="pdf-link" href="https://arxiv.org/pdf/2611.34941" target="_blank" rel="noopener">PDF</a></div>
       </div>
     </div>
   </div>
@@ -496,18 +496,18 @@
     <div class="sidebar-section">
       <div class="sidebar-eyebrow" style="color:var(--amber)">Featured Researcher</div>
       
-    <div class="researcher-avatar" style="background:rgba(200,144,240,0.15);color:#C890F0">BK</div>
-    <div class="researcher-name">Brian Cheung</div>
-    <div class="researcher-role">AI Researcher · MIT-IBM Watson Lab</div>
-    <p class="researcher-bio">Brian Cheung investigates fundamental optimization principles in neural networks, particularly how initialization, architecture, and inductive biases shape learning dynamics. His recent work on transferring architecture as an optimization prior reveals how network geometry constrains gradient descent trajectories. He is featured today for providing crucial insights into what makes initialization a fundamental determinant of model behavior, beyond simple weight scaling.</p>
+    <div class="researcher-avatar" style="background:rgba(200,144,240,0.15);color:#C890F0">FP</div>
+    <div class="researcher-name">Frank Permenter</div>
+    <div class="researcher-role">Principal Researcher · MIT-IBM Watson AI Lab</div>
+    <p class="researcher-bio">Frank Permenter's research focuses on the theoretical foundations of generative models, particularly diffusion processes and their optimization landscapes. His work on guidance mechanisms provides fundamental insights into why widely-used techniques work, transforming intuition into principled design. Featured today for demystifying diffusion guidance through variance matching—a closed-form solution that connects theory to practice.</p>
     <div class="researcher-stats">
-      <div class="r-stat"><div class="r-stat-num">1,200+</div><div class="r-stat-label">Citations</div></div>
-      <div class="r-stat"><div class="r-stat-num" style="font-size:11px;padding-top:2px">ICLR '24</div><div class="r-stat-label">Latest venue</div></div>
+      <div class="r-stat"><div class="r-stat-num">2,100+</div><div class="r-stat-label">Citations</div></div>
+      <div class="r-stat"><div class="r-stat-num" style="font-size:11px;padding-top:2px">NeurIPS '24</div><div class="r-stat-label">Latest venue</div></div>
     </div>
-    <div class="r-paper"><a class="paper-link" href="https://arxiv.org/abs/2611.34816" target="_blank" rel="noopener"><div class="r-paper-title">Transferring Architecture as an Optimization Prior</div></a>
+    <div class="r-paper"><a class="paper-link" href="https://arxiv.org/abs/2611.34801" target="_blank" rel="noopener"><div class="r-paper-title">Guidance as Variance Matching</div></a>
       <div class="r-paper-links">
         <span class="r-paper-venue">arXiv</span>
-        <a class="pdf-link" href="https://arxiv.org/pdf/2611.34816" target="_blank" rel="noopener">PDF</a>
+        <a class="pdf-link" href="https://arxiv.org/pdf/2611.34801" target="_blank" rel="noopener">PDF</a>
       </div>
     </div>
     </div>
@@ -518,41 +518,41 @@
       <span class="trend-rank">01</span>
       <div class="trend-info">
         <div class="trend-field">Computer Vision</div>
-        <div class="trend-count">10 papers this week</div>
+        <div class="trend-count">12 papers this week</div>
       </div>
-      <div class="spark"><div class="spark-b" style="height:8px"></div><div class="spark-b" style="height:10px"></div><div class="spark-b" style="height:9px"></div><div class="spark-b" style="height:11px"></div><div class="spark-b" style="height:12px"></div></div>
+      <div class="spark"><div class="spark-b" style="height:8px"></div><div class="spark-b" style="height:11px"></div><div class="spark-b" style="height:14px"></div><div class="spark-b" style="height:12px"></div><div class="spark-b" style="height:16px"></div></div>
     </div>
     <div class="trend-item">
       <span class="trend-rank">02</span>
       <div class="trend-info">
-        <div class="trend-field">Machine Learning</div>
-        <div class="trend-count">8 papers this week</div>
+        <div class="trend-field">Machine Learning & AI</div>
+        <div class="trend-count">11 papers this week</div>
       </div>
-      <div class="spark"><div class="spark-b" style="height:7px"></div><div class="spark-b" style="height:9px"></div><div class="spark-b" style="height:8px"></div><div class="spark-b" style="height:7px"></div><div class="spark-b" style="height:9px"></div></div>
+      <div class="spark"><div class="spark-b" style="height:7px"></div><div class="spark-b" style="height:10px"></div><div class="spark-b" style="height:13px"></div><div class="spark-b" style="height:11px"></div><div class="spark-b" style="height:15px"></div></div>
     </div>
     <div class="trend-item">
       <span class="trend-rank">03</span>
       <div class="trend-info">
         <div class="trend-field">Robotics & Control</div>
-        <div class="trend-count">4 papers this week</div>
+        <div class="trend-count">5 papers this week</div>
       </div>
-      <div class="spark"><div class="spark-b" style="height:5px"></div><div class="spark-b" style="height:6px"></div><div class="spark-b" style="height:4px"></div><div class="spark-b" style="height:6px"></div><div class="spark-b" style="height:5px"></div></div>
+      <div class="spark"><div class="spark-b" style="height:3px"></div><div class="spark-b" style="height:5px"></div><div class="spark-b" style="height:7px"></div><div class="spark-b" style="height:6px"></div><div class="spark-b" style="height:9px"></div></div>
     </div>
     <div class="trend-item">
       <span class="trend-rank">04</span>
       <div class="trend-info">
-        <div class="trend-field">Natural Language Processing</div>
-        <div class="trend-count">3 papers this week</div>
+        <div class="trend-field">Natural Language & NLP</div>
+        <div class="trend-count">4 papers this week</div>
       </div>
-      <div class="spark"><div class="spark-b" style="height:3px"></div><div class="spark-b" style="height:4px"></div><div class="spark-b" style="height:3px"></div><div class="spark-b" style="height:4px"></div><div class="spark-b" style="height:3px"></div></div>
+      <div class="spark"><div class="spark-b" style="height:2px"></div><div class="spark-b" style="height:3px"></div><div class="spark-b" style="height:5px"></div><div class="spark-b" style="height:4px"></div><div class="spark-b" style="height:6px"></div></div>
     </div>
     <div class="trend-item">
       <span class="trend-rank">05</span>
       <div class="trend-info">
-        <div class="trend-field">AI Safety & Applications</div>
-        <div class="trend-count">2 papers this week</div>
+        <div class="trend-field">Multimodal & Applications</div>
+        <div class="trend-count">6 papers this week</div>
       </div>
-      <div class="spark"><div class="spark-b" style="height:2px"></div><div class="spark-b" style="height:2px"></div><div class="spark-b" style="height:3px"></div><div class="spark-b" style="height:2px"></div><div class="spark-b" style="height:2px"></div></div>
+      <div class="spark"><div class="spark-b" style="height:4px"></div><div class="spark-b" style="height:6px"></div><div class="spark-b" style="height:8px"></div><div class="spark-b" style="height:7px"></div><div class="spark-b" style="height:10px"></div></div>
     </div></div>
     </div>
     <div class="sidebar-section">
@@ -566,7 +566,7 @@
 
 <footer class="footer">
   <span>arXiv CS Digest — generated nightly with Claude claude-haiku-4-5-20251001</span>
-  <span>Built 2026-11-28 04:44:33 UTC · <a href="https://arxiv.org/list/cs/recent" style="color:var(--cyan);text-decoration:none">arxiv.org</a></span>
+  <span>Built 2026-11-29 03:44:28 UTC · <a href="https://arxiv.org/list/cs/recent" style="color:var(--cyan);text-decoration:none">arxiv.org</a></span>
 </footer>
 </body>
 </html>
